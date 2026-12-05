@@ -155,28 +155,28 @@ png(here("covariates_adjusted","Figures","MA_mild.png"), width = 1200, height = 
 plotMA(res_mild)
 dev.off()
 sig_res_mild <- subset(res_mild, padj<0.05 & abs(log2FoldChange)>1)
-sig_res_mild # 2 DEGs are observed
+sig_res_mild
 
 res_cog <-results(dds_deseq, name="Condition_Cognitive.impairment_vs_No.cognitive.impairment")
 png(here("covariates_adjusted", "Figures","MA_cog.png"), width = 1200, height = 900, res = 150)
 plotMA(res_cog)
 dev.off()
 sig_res_cog <- subset(res_cog, padj<0.05 & abs(log2FoldChange)>1)
-sig_res_cog #5 DEGs are observed
+sig_res_cog
 
 res_Alz <- results(dds_deseq, name="Condition_Alzheimer.s.disease_vs_No.cognitive.impairment")
 png(here("covariates_adjusted", "Figures","MA_Alz.png"), width = 1200, height = 900, res = 150)
 plotMA(res_Alz)
 dev.off()
 sig_res_alz <- subset(res_Alz, padj<0.05 & abs(log2FoldChange)>1)
-sig_res_alz #0 DEGs are observed
+sig_res_alz
 
 res_Alz_cog <- results(dds_deseq,name="Condition_Alzheimer.s.disease..Cognitive.impairment_vs_No.cognitive.impairment")
 png(here("covariates_adjusted", "Figures","MA_Alz_cog.png"), width = 1200, height = 900, res = 150)
 plotMA(res_Alz_cog)
 dev.off()
 sig_res_Alz_cog <- subset(res_Alz_cog, padj<0.05 & abs(log2FoldChange)>1)
-sig_res_Alz_cog #1 DEG is observed
+sig_res_Alz_cog
 
 
 #***************************************************
