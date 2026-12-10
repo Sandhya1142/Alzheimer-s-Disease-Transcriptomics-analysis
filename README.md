@@ -32,8 +32,7 @@ The following dataset has been taken from the **ENCODE** dataset (The Encycloped
 
 **4. ANALYSIS WORKFLOW**
 
-<img width="1040" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/560b6cee-70a8-437e-998e-ff25163f607f" />
-
+<img width="1040" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/94c93297-7108-4da4-8051-ba335de4a559" />
 
 
 
