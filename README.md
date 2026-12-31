@@ -82,7 +82,7 @@ Thus, the analysis was performed again including them as covariates
 
 
 **6.2 Design**
-The design was updates to '~Age+Sex+condition' and 33 DEGs were identified across all comparisons. 
+The design was updated to '~Age+Sex+condition' and 33 DEGs were identified across all comparisons. 
 
 
 **6.3 Results**
